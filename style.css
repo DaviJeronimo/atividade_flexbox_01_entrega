@@ -1,0 +1,78 @@
+body {
+    margin: 0;
+    background-color: #f8f8f8;
+    color: #212427
+}
+
+h1 {
+    width: fit-content;
+    margin: auto;
+}
+
+.caixa {
+    border-radius: 5px;
+}
+
+.pai {
+    width: 80%;
+    height: 350px;
+    margin: auto;
+    background-color: antiquewhite;
+    border: solid 2px #212427;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-direction: column;
+    
+}
+
+.filho {
+    width: 80px;
+    height: 80px;
+    border-radius: 50px;
+    text-align: center;
+}
+
+.cor1 {
+    display: flex;
+    justify-content: center;
+    align-self: flex-start;
+    background-color: #ED145B;
+}
+
+/* Foi utillizado margin-right e margin-left para organizar a posição das bolas número 2 e número 3 */
+.cor2 { 
+   display: flex;
+    order: 3;
+    justify-content: center;
+    align-self: center;
+    margin-right: 600px;
+    background-color: #63B1BC;
+}
+
+.cor3 {
+    display: flex;
+    order: 2;
+    justify-content: center;
+    margin-left: 100px;
+    background-color: #EFB661;
+}
+
+.instrucoes {
+    width: 80%;
+    margin: auto;
+    text-align: left;
+}
+
+.footer {
+    background-color: antiquewhite;
+    height: 130px;
+    margin-top: 50px;
+    padding-top: 20px;
+    text-align: center;
+}
+
+img {
+    width: 20%;
+}
